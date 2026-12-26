@@ -1,0 +1,4 @@
+FGUPD1 MEUCIH9vppWFVjjzwLruDuqSMNmwXu5e5vQaFJFYUZA8hnPsAiEAxn0/pZAj7NNleWSas4EhWnQcQXwK04igmb/8IKzskIE=
+melon-patch-list 1
+serial 1
+patcher 30 0.12.0 63338450 c913264777ead574e9e9da63479097bab8e5313c0293b55881629603af86c2db https://github.com/xavier162/melon-patch/releases/download/v0.12.0/MelonPatch.apk

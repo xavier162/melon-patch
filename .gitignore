@@ -1,0 +1,11 @@
+# never commit signing keys
+*PRIVATE*
+*.pem
+*.key
+*.p12
+*.jks
+eos.*
+# the app goes into Releases
+*.apk
+bin/
+obj/
