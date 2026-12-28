@@ -1,4 +1,5 @@
-FGUPD1 MEUCIH9vppWFVjjzwLruDuqSMNmwXu5e5vQaFJFYUZA8hnPsAiEAxn0/pZAj7NNleWSas4EhWnQcQXwK04igmb/8IKzskIE=
+FGUPD1 MEUCIAHm0ACXUowrgBLhgsvm5oz4OXsKg5ROtpqeoEmcjasuAiEA/7E1MjLq9B0OUkP7hl0RAM5df5gr8Z93AaNq+11NjmQ=
 melon-patch-list 1
-serial 1
-patcher 30 0.12.0 63338450 c913264777ead574e9e9da63479097bab8e5313c0293b55881629603af86c2db https://github.com/xavier162/melon-patch/releases/download/v0.12.0/MelonPatch.apk
+serial 2
+patcher 31 0.13.0 63580771 d6402ed4f25b81cae4b2cb54868ffddb55ba535057b6245d5b67e4dcf418645c https://github.com/xavier162/melon-patch/releases/download/v0.13.0/MelonPatch.apk
+loader 0.13.0
